@@ -1,0 +1,13 @@
+@page
+@model LockoutModel
+@{
+    ViewData["Title"] = "Обліковий запис заблоковано";
+}
+
+<header>
+    <h1 class="text-danger">@ViewData["Title"]</h1>
+    <p class="text-danger">
+        Цей обліковий запис тимчасово заблоковано після 3 невдалих спроб входу.
+        Спробуйте пізніше (через 5 хвилин).
+    </p>
+</header>
